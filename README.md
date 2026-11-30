@@ -68,7 +68,7 @@ Lotus-Logo/
 
 ## 📸 Preview
 
-![Logo Preview](logo-preview.png)
+![Logo Preview](assets/logo-preview.png)
 
 ## 📄 License
 
