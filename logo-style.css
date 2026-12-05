@@ -388,48 +388,58 @@ body {
     z-index: 5;
 }
 
-/* Hover & Focus Effects */
+/* Hover, Focus & Auto-Bloom Effects */
 
-.logo:hover {
+.logo:hover,
+.logo.bloomed {
     box-shadow:
         0 0 1rem 0.5rem hsla(0, 100%, 0%, 0.75),
         inset 0px 0px 1rem 0.5rem hsl(350, 100%, 70%, 0.75); /* Adjust Box shadow from here */
 }
 
-.logo:hover .logo-text {
+.logo:hover .logo-text,
+.logo.bloomed .logo-text {
     word-spacing: 0.5em;
     transform: translateY(-3em);
 }
 
-.logo:hover .element-left {
+.logo:hover .element-left,
+.logo.bloomed .element-left {
     transform: translateX(-0.9rem) translateY(0.75rem) rotateZ(-90deg);
 }
 
-.logo:hover .element-mid-left {
+.logo:hover .element-mid-left,
+.logo.bloomed .element-mid-left {
     transform: translateX(-0.6rem) translateY(0.25rem) rotateZ(-67.5deg);
 }
 
-.logo:hover .element-mid-right {
+.logo:hover .element-mid-right,
+.logo.bloomed .element-mid-right {
     transform: translateX(0.6rem) translateY(0.25rem) rotateZ(-22.5deg);
 }
 
-.logo:hover .element-right {
+.logo:hover .element-right,
+.logo.bloomed .element-right {
     transform: translateX(0.9rem) translateY(0.8rem) rotateZ(0deg);
 }
 
-.logo:hover .leaf-1 {
+.logo:hover .leaf-1,
+.logo.bloomed .leaf-1 {
     transform: translateX(-0.5rem) translateY(0.9rem) rotateZ(-115deg);
 }
 
-.logo:hover .leaf-2 {
+.logo:hover .leaf-2,
+.logo.bloomed .leaf-2 {
     transform: translateX(-0.5rem) translateY(0.2rem) rotateZ(-75deg);
 }
 
-.logo:hover .leaf-3 {
+.logo:hover .leaf-3,
+.logo.bloomed .leaf-3 {
     transform: translateX(0.5rem) translateY(0.2rem) rotateZ(-15deg);
 }
 
-.logo:hover .leaf-4 {
+.logo:hover .leaf-4,
+.logo.bloomed .leaf-4 {
     transform: translateX(0.5rem) translateY(0.9rem) rotateZ(25deg);
 }
 
