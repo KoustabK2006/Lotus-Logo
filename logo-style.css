@@ -68,6 +68,24 @@ After following the above steps, here are few things to keep in mind before usin
     </button>
 */
 
+/* Required Javascript      (Optional, Adds Auto-Bloom to the logo)
+
+const logo = document.querySelector(".logo");
+            const BLOOM_MS = 10000;
+            const UNBLOOM_MS = 4000;
+
+            function cycleBloom(shouldBloom) {
+                logo.classList.toggle("bloomed", shouldBloom);
+                setTimeout(
+                    () => cycleBloom(!shouldBloom),
+                    shouldBloom ? BLOOM_MS : UNBLOOM_MS,
+                );
+            }
+
+            setTimeout(() => cycleBloom(true), UNBLOOM_MS);
+
+*/
+
 /* #Required-Imports    (Must be pasted at a ".css" page extension) */
 
 @import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");

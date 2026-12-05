@@ -1,6 +1,6 @@
 # 🪷 LOTUS Logo
 
-An animated LOTUS logo built with **pure HTML & CSS**, no JavaScript required.
+An animated LOTUS logo built with **pure HTML & CSS**, and very minimal Javascript to Auto-bloom.
 
 Hover over the logo to watch the petals and leaves open while the text lifts away. Click it to reveal your social media links in a circular menu.
 
