@@ -136,6 +136,7 @@ body {
     user-select: none;
     cursor: pointer;
     transform: scale(1); /* Scale Up or Down the Logo from here */
+    transition: border-radius cubic-bezier(0.75, 0, 0.25, 1) 600ms;
 }
 
 .logo::before {
@@ -264,6 +265,7 @@ body {
     text-shadow:
         0 0 0.75em hsl(350, 100%, 80%, 1),
         0 0 0.1em hsl(0, 0%, 100%, 0.1);
+    will-change: transform;
     transition: all cubic-bezier(0.75, 0, 0.25, 1) 750ms;
     z-index: 1;
 }
@@ -303,6 +305,7 @@ body {
     );
     border: 1px solid var(--pink-dark);
     border-radius: 100% 0;
+    will-change: transform;
     transition: transform cubic-bezier(0, 0.6, 1, 1) 500ms;
 }
 
@@ -378,6 +381,7 @@ body {
     );
     border: 1px solid var(--green-dark);
     border-radius: 100% 0;
+    will-change: transform;
     transition: transform cubic-bezier(0, 0.6, 1, 1) 500ms;
 }
 
@@ -475,6 +479,11 @@ body {
 
 .logo:focus {
     border-radius: 50%;
+}
+
+.logo:focus::before {
+    opacity: 0;
+    transition: opacity linear 150ms;
 }
 
 .logo:focus .status {
