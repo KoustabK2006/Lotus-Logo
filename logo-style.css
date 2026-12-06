@@ -93,6 +93,10 @@ const logo = document.querySelector(".logo");
 
 /* #Required-CSS    (Must be pasted at a ".css" page extension) */
 
+* {
+    -webkit-tap-highlight-color: transparent;
+}
+
 .logo,
 .logo-text,
 .logo-container,
@@ -132,9 +136,18 @@ body {
     user-select: none;
     cursor: pointer;
     transform: scale(1); /* Scale Up or Down the Logo from here */
-    transition:
-        box-shadow linear 500ms,
-        border-radius cubic-bezier(0.75, 0, 0.25, 1) 600ms;
+}
+
+.logo::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: inset 0px 0px 1rem 0.5rem hsl(350, 100%, 70%, 0.75); /* Adjust inset glow from here */
+    opacity: 0;
+    pointer-events: none;
+    will-change: opacity;
+    transition: opacity linear 500ms;
 }
 
 .status {
@@ -149,6 +162,7 @@ body {
     grid-template-columns: 10rem 10rem;
     grid-template-rows: 10rem 10rem;
     transform: scale(0);
+    will-change: transform;
     transition: transform cubic-bezier(0.75, 0, 0.25, 1) 600ms;
     z-index: 7;
 }
@@ -408,11 +422,9 @@ body {
 
 /* Hover, Focus & Auto-Bloom Effects */
 
-.logo:hover,
-.logo.bloomed {
-    box-shadow:
-        0 0 1rem 0.5rem hsla(0, 100%, 0%, 0.75),
-        inset 0px 0px 1rem 0.5rem hsl(350, 100%, 70%, 0.75); /* Adjust Box shadow from here */
+.logo:hover::before,
+.logo.bloomed::before {
+    opacity: 1;
 }
 
 .logo:hover .logo-text,
